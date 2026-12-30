@@ -2,7 +2,11 @@
 
 **An AI-assisted software engineering workspace — by Mojora AI.**
 
-> Historical project showcase · original implementation snapshot: October 2026. The former production service was decommissioned on 26 October 2026. This is a documentation-only project profile, not a downloadable application, active service, or production-readiness claim.
+> Historical project showcase · original implementation snapshot: October 2026. The former production service was decommissioned on 26 October 2026. This is a historical project profile plus an independently checked, restricted **MIT Planning Core source reference**. It is not a downloadable full agent application, active service, or production-readiness claim.
+
+## Open-source Planning Core
+
+[Explore the genuine C# reference subset](source/README.md) · [MIT license](source/LICENSE). It includes deterministic project planning, in-memory state-transition rules and original unit tests, with no real provider, shell, terminal, project filesystem, network or host execution. All 14 synthetic checks and 13 original selected planning tests passed in isolation. This is a safe, reusable reference subset, not the complete historical workspace.
 
 ## Purpose
 
@@ -32,5 +36,5 @@ This case study describes the historical October 2026 implementation. Provider/w
 
 ## Origin and rights
 
-A Mojora AI project originally developed under the working title *Mojora Claude*. It integrates independently supplied coding-agent and engineering tools and is not their replacement, official distribution or affiliated product. Mentions of third-party names describe integrations only. No original source, provider software, model weights, user content, deployment configuration or credentials are distributed in this showcase. See [Third-party acknowledgements](NOTICE.md).
+A Mojora AI project originally developed under the working title *Mojora Claude*. It integrates independently supplied coding-agent and engineering tools and is not their replacement, official distribution or affiliated product. Mentions of third-party names describe integrations only. Only the curated Planning Core reference source is distributed here. The original agent host, provider software, model weights, user content, private deployment configuration and credentials are excluded. See [Third-party acknowledgements](NOTICE.md).
 

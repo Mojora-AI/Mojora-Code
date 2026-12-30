@@ -1,0 +1,122 @@
+{
+  "scope": "Resolved optional test packages; no packages or binaries bundled; package licenses remain applicable.",
+  "packages": [
+    {
+      "name": "Microsoft.CodeCoverage",
+      "version": "17.14.1",
+      "declared_license": "MIT",
+      "license_url": "https://licenses.nuget.org/MIT",
+      "project_url": "https://github.com/microsoft/vstest",
+      "content_hash": "pmTrhfFIoplzFVbhVwUquT+77CbGH+h4/3mBpdmIlYtBi9nAB+kKI6dN3A/nV4DFi3wLLx/BlHIPK+MkbQ6Tpg==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "Microsoft.NET.Test.Sdk",
+      "version": "17.14.1",
+      "declared_license": "MIT",
+      "license_url": "https://licenses.nuget.org/MIT",
+      "project_url": "https://github.com/microsoft/vstest",
+      "content_hash": "HJKqKOE+vshXra2aEHpi2TlxYX7Z9VFYkr+E5rwEvHC8eIXiyO+K9kNm8vmNom3e2rA56WqxU+/N9NJlLGXsJQ==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "Microsoft.TestPlatform.ObjectModel",
+      "version": "17.14.1",
+      "declared_license": "MIT",
+      "license_url": "https://licenses.nuget.org/MIT",
+      "project_url": "https://github.com/microsoft/vstest",
+      "content_hash": "xTP1W6Mi6SWmuxd3a+jj9G9UoC850WGwZUps1Wah9r1ZxgXhdJfj1QqDLJkFjHDCvN42qDL2Ps5KjQYWUU0zcQ==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "Microsoft.TestPlatform.TestHost",
+      "version": "17.14.1",
+      "declared_license": "MIT",
+      "license_url": "https://licenses.nuget.org/MIT",
+      "project_url": "https://github.com/microsoft/vstest",
+      "content_hash": "d78LPzGKkJwsJXAQwsbJJ7LE7D1wB+rAyhHHAaODF+RDSQ0NgMjDFkSA1Djw18VrxO76GlKAjRUhl+H8NL8Z+Q==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "declared_license": "MIT",
+      "license_url": "https://licenses.nuget.org/MIT",
+      "project_url": "https://www.newtonsoft.com/json",
+      "content_hash": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit",
+      "version": "2.9.3",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "TlXQBinK35LpOPKHAqbLY4xlEen9TBafjs0V5KnA4wZsoQLQJiirCR4CbIXvOH8NzkW4YeJKP5P/Bnrodm0h9Q==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.abstractions",
+      "version": "2.0.3",
+      "declared_license": null,
+      "license_url": "https://raw.githubusercontent.com/xunit/xunit/master/license.txt",
+      "project_url": "https://github.com/xunit/xunit",
+      "content_hash": "pot1I4YOxlWjIb5jmwvvQNbTrZ3lJQ+jUGkGjWE3hEFM0l5gOnBWS+H3qsex68s5cO52g+44vpGzhAt+42vwKg==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.analyzers",
+      "version": "1.18.0",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "OtFMHN8yqIcYP9wcVIgJrq01AfTxijjAqVDy/WeQVSyrDC1RzBWeQPztL49DN2syXRah8TYnfvk035s7L95EZQ==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.assert",
+      "version": "2.9.3",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "/Kq28fCE7MjOV42YLVRAJzRF0WmEqsmflm0cfpMjGtzQ2lR5mYVj1/i0Y8uDAOLczkL3/jArrwehfMD0YogMAA==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.core",
+      "version": "2.9.3",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "BiAEvqGvyme19wE0wTKdADH+NloYqikiU0mcnmiNyXaF9HyHmE6sr/3DC5vnBkgsWaE6yPyWszKSPSApWdRVeQ==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.extensibility.core",
+      "version": "2.9.3",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "kf3si0YTn2a8J8eZNb+zFpwfoyvIrQ7ivNk5ZYA5yuYk1bEtMe4DxJ2CF/qsRgmEnDr7MnW1mxylBaHTZ4qErA==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.extensibility.execution",
+      "version": "2.9.3",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "yMb6vMESlSrE3Wfj7V6cjQ3S4TXdXpRqYeNEI3zsX31uTsGMJjEw6oD5F5u1cHnMptjhEECnmZSsPxB6ChZHDQ==",
+      "scope": "optional offline original test suite, not runtime"
+    },
+    {
+      "name": "xunit.runner.visualstudio",
+      "version": "3.1.0",
+      "declared_license": "Apache-2.0",
+      "license_url": "https://licenses.nuget.org/Apache-2.0",
+      "project_url": null,
+      "content_hash": "K9O9TOzugqOo4LJ87uuq1VG8RAqGp20Ng85Wx932oT5LNBkIgeeGYubVW5UMnOOTanFNbGavmbuYrJr4INzSwg==",
+      "scope": "optional offline original test suite, not runtime"
+    }
+  ]
+}
